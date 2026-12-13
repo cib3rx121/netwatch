@@ -1,0 +1,5 @@
+2026-12-14 08:01:12 INFO  router-lisboa   interface Gi0/1 up
+2026-12-14 08:03:47 WARN  switch-porto    cpu 85%
+2026-12-14 08:05:02 ERROR router-lisboa   interface Gi0/2 down
+2026-12-14 08:07:30 INFO  firewall-faro   regra 120 aplicada
+2026-12-14 08:09:55 ERROR switch-porto    perda de pacotes 12%
