@@ -2,8 +2,7 @@
 
 #define VERSAO "0.1"
 
-int main() {
-	printf("NetWatch %s\n", VERSAO);
-
-return 0;
+int main(void) {
+	printf("NetWatch v%s\n", VERSAO);
+	return 0;
 }
