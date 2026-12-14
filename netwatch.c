@@ -5,7 +5,7 @@
 
 int main(void) {
 	char linha[TAMANHO];
-	int aux,i,nlinha=0;
+	int i,nlinha=0;
 
 	printf("NetWatch v%s\n", VERSAO);
 
@@ -13,10 +13,8 @@ int main(void) {
 
 	while (fgets(linha, sizeof(linha), stdin) != NULL) {
 		
-		aux=sizeof(linha);
-		
-		for (i = 0; i <= aux; i++) {
-			if (linha[i] != '\n')
+		for (i = 0; linha[i] != '\0'; i++) {
+			if (linha[i] == '\n')
 			nlinha++;
 		}
 	}
