@@ -12,7 +12,7 @@ int main(void) {
 	/*Conta numero de linhas do log*/
 
 	while (fgets(linha, sizeof(linha), stdin) != NULL) {
-	
+
 		for (i = 0; linha[i] != '\0'; i++) {
 			if (linha[i] == '\n')
 				nlinha++;
