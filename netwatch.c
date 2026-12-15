@@ -31,13 +31,13 @@ int main(void) {
 				info++;
 		
 			else if (strncmp(linha+POS_NIVEL, "WARN", TAM_WARN) == 0)
-			warn++;
+				warn++;
 
 			else if (strncmp(linha+POS_NIVEL, "ERROR", TAM_ERROR) == 0)
-			error++;
-
-		inicio = linha[i-1];
+				error++;
 		}
+	
+		inicio = linha[i-1];
 	}
 
 	if (i != 0 && linha[i-1] != '\n')
