@@ -20,14 +20,17 @@ int main(void) {
 				nlinha++;
 		}
 		
-		if (strncmp(linha+POS_NIVEL, "INFO", 4) == 0)
-			info++;
+		if (i > 20) {
 		
-		else if (strncmp(linha+POS_NIVEL, "WARN", 4) == 0)
+			if (strncmp(linha+POS_NIVEL, "INFO", 4) == 0)
+				info++;
+		
+			else if (strncmp(linha+POS_NIVEL, "WARN", 4) == 0)
 			warn++;
 		
-		else if (strncmp(linha+POS_NIVEL, "ERROR", 5) == 0)
+			else if (strncmp(linha+POS_NIVEL, "ERROR", 5) == 0)
 			error++;
+		}
 	}
 
 	if (i != 0 && linha[i-1] != '\n')
