@@ -13,8 +13,7 @@ int main(void) {
 				tamanho++;
 		}
 		nlinha++;
-		printf("Linha %d: %d\n",nlinha, tamanho);
+		printf("Linha %d: %d\n", nlinha, tamanho);
 	}
 	return 0;
 }
-
